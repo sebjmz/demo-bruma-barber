@@ -1,0 +1,179 @@
+{
+  "mode": "ecommerce",
+  "demoBadge": true,
+  "demoUrl": "https://www.sebastianjimenez.cl/#demos",
+  "demoBadgeText": "Demo en vivo · así se vería una web de este rubro. Quiero una para mi negocio →",
+  "contact": {
+    "whatsapp": "56951134778",
+    "address": "Reñaca, Viña del Mar (demo, sin número)",
+    "hours": "Martes a sábado de 10:00 a 20:00"
+  },
+  "deliveryZones": [
+    {
+      "name": "Atención en la barbería",
+      "cost": 0
+    },
+    {
+      "name": "Despacho de productos en Reñaca",
+      "cost": 2500
+    },
+    {
+      "name": "Despacho de productos en Viña",
+      "cost": 3500
+    },
+    {
+      "name": "Despacho de productos en Concón",
+      "cost": 4000
+    }
+  ],
+  "brand": {
+    "name": "Bruma Barber Lab",
+    "tagline": "Corte · Barba · Afeitado clásico · Reñaca",
+    "city": "Reñaca, Viña del Mar"
+  },
+  "seo": {
+    "title": "Bruma Barber Lab | Barbería en Reñaca",
+    "description": "Cortes, barba y afeitado clásico en Reñaca. Reserva por WhatsApp y lleva productos de cuidado."
+  },
+  "theme": {
+    "primary": "#1a1a1a",
+    "accent": "#c4a46a",
+    "background": "#f6f3ee",
+    "text": "#1a1a1a"
+  },
+  "announcements": [
+    "RESERVA TU HORA POR WHATSAPP",
+    "AFEITADO CLÁSICO CON TOALLA CALIENTE",
+    "PRODUCTOS DE CUIDADO PARA LLEVAR"
+  ],
+  "hero": {
+    "kicker": "Barbería en Reñaca",
+    "title": "Corte preciso. Barba en orden. Sin vueltas.",
+    "subtitle": "Reservas por la web, productos en el carrito y la hora se confirma por WhatsApp. Así el sillón no queda tomado a ciegas.",
+    "image": "https://images.unsplash.com/photo-1585747860715-2ba37e788b70?auto=format&fit=crop&w=1600&q=80",
+    "ctaPrimary": "Reservar o comprar"
+  },
+  "trustBadges": [
+    {
+      "title": "Hora por WhatsApp",
+      "desc": "Confirmas día y horario altiro"
+    },
+    {
+      "title": "Afeitado clásico",
+      "desc": "Toalla caliente y navaja"
+    },
+    {
+      "title": "Productos en tienda",
+      "desc": "Ceras, aceites y bálsamos"
+    },
+    {
+      "title": "Reñaca",
+      "desc": "Llegas, te sientas, sales ordenado"
+    }
+  ],
+  "catalogTitle": "Servicios y productos",
+  "liveStatus": "Horas disponibles · se confirman por WhatsApp",
+  "products": [
+    {
+      "id": 1,
+      "category": "Servicios",
+      "name": "Corte clásico",
+      "unit": "Incluye lavado y peinado",
+      "price": 15000,
+      "badge": "Más pedido",
+      "img": "https://images.unsplash.com/photo-1503951914875-452162b0f3ea?auto=format&fit=crop&w=800&q=80",
+      "desc": "Corte a máquina y tijera, según tu estilo."
+    },
+    {
+      "id": 2,
+      "category": "Servicios",
+      "name": "Corte + barba",
+      "unit": "Perfilado con navaja",
+      "price": 22000,
+      "badge": "",
+      "img": "https://images.unsplash.com/photo-1622286342621-4bd3931a38b0?auto=format&fit=crop&w=800&q=80",
+      "desc": "Corte y arreglo de barba en la misma hora."
+    },
+    {
+      "id": 3,
+      "category": "Servicios",
+      "name": "Afeitado clásico",
+      "unit": "Toalla caliente · navaja",
+      "price": 14000,
+      "badge": "",
+      "img": "https://images.unsplash.com/photo-1599351431202-1e0f0137899a?auto=format&fit=crop&w=800&q=80",
+      "desc": "Ritual completo, piel menos irritada."
+    },
+    {
+      "id": 4,
+      "category": "Productos",
+      "name": "Aceite para barba",
+      "unit": "30 ml",
+      "price": 12900,
+      "badge": "",
+      "img": "https://images.unsplash.com/photo-1621607512214-68297480165e?auto=format&fit=crop&w=800&q=80",
+      "desc": "Suaviza y le da brillo, sin apelmazar."
+    },
+    {
+      "id": 5,
+      "category": "Productos",
+      "name": "Cera de peinar",
+      "unit": "Fijación media",
+      "price": 9900,
+      "badge": "",
+      "img": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=800&q=80",
+      "desc": "Acabado natural, se lava fácil."
+    },
+    {
+      "id": 6,
+      "category": "Productos",
+      "name": "Bálsamo after shave",
+      "unit": "50 ml",
+      "price": 8900,
+      "badge": "",
+      "img": "https://images.unsplash.com/photo-1556228720-195a672e8a03?auto=format&fit=crop&w=800&q=80",
+      "desc": "Calma la piel después del afeitado."
+    }
+  ],
+  "upsells": [
+    {
+      "id": 81,
+      "name": "Peine de madera",
+      "price": 4900,
+      "img": "https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?auto=format&fit=crop&w=200&q=80"
+    },
+    {
+      "id": 82,
+      "name": "Capa de corte plegable",
+      "price": 7900,
+      "img": "https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=200&q=80"
+    }
+  ],
+  "b2b": {
+    "navLabel": "Convenios",
+    "kicker": "Empresas y grupos",
+    "title": "Convenio para equipos que quieren llegar presentables.",
+    "description": "Horas bloqueadas y descuento por grupo. Se acuerda por WhatsApp.",
+    "image": "https://images.unsplash.com/photo-1521590832167-7bcbfaaae1b2?auto=format&fit=crop&w=1200&q=80",
+    "items": [
+      {
+        "title": "Bloque de horas para un equipo",
+        "desc": "Varios cortes el mismo día, sin espera larga."
+      },
+      {
+        "title": "Pack productos para regalo",
+        "desc": "Aceite, cera y peine, listos para entregar."
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "q": "¿La hora queda reservada al enviar el carrito?",
+      "a": "El pedido llega por WhatsApp y ahí se confirma el día y la hora. Hasta que no confirmemos, la hora no está tomada."
+    },
+    {
+      "q": "¿Puedo llevar solo productos?",
+      "a": "Sí. Eliges despacho o retiro en la barbería."
+    }
+  ]
+}
